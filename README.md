@@ -39,7 +39,7 @@ sus criterios de aceptación.
 **Convención de commits:** cada commit empieza por la tarea y cita su issue.
 
 ```
-T10: búsqueda en vivo por título, autor y resumen (#12)
+T10: búsqueda en vivo por título, autor y resumen (#11)
 ```
 
 El primer commit contiene el HTML y las imágenes de partida **sin modificar**. Sirve de
