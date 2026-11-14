@@ -1,0 +1,12 @@
+# Ficheros del sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Configuración de editores
+.idea/
+.vscode/
+
+# Temporales
+*.tmp
+*~
