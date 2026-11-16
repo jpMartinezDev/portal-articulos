@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal nuevo artículo</title>
+    <link rel="stylesheet" href="static/articles.css">
+</head>
+<body>
+    <header>
+        <h1><a href="index.html">Portal de Lectura y Clasificación Inteligente de Artículos</a></h1>
+        <div id="usuario-panel">
+            <p>Estado: <em>Invitado</em> | <a href="login.html">Iniciar sesión</a> | <a href="registro.html">Crear cuenta</a> | <a href="nuevo-articulo.html">Publicar nuevo artículo</a></p>
+        </div>
+    </header>
+
+    <nav>
+		<h2>Categorías y Filtros</h2>
+        <ul>
+            <li><a class="topic-tab" href="">Recientes</a></li>
+            <li><a class="topic-tab" href="">Algoritmos</a></li>
+            <li><a class="topic-tab" href="">Internet</a></li>
+            <li><a class="topic-tab" href="">Telecomunicaciones</a></li>
+            <li><a class="topic-tab" href="">Programación</a></li>
+            <li><a class="topic-tab" href="">Machine Learning</a></li>
+        </ul>
+	</nav>
+    
+    <main>
+        <h2>Nuevo artículo</h2>
+        <form id="publicar-nuevo-articulo">
+            <div class="div-formulario">
+                <label for="titulo">Título</label>
+                <input type="text" id="titulo" name="titulo" required>
+            </div>
+
+            <div class="div-formulario">
+                <label for="autor">Autor</label>
+                <input type="text" id="autor" name="autor" required>
+            </div>
+
+            <div class="div-formulario">
+                <label for="resumen">Resumen</label>
+                <textarea id="resumen" rows="3" name="resumen" required></textarea>
+            </div>
+
+            <div class="div-formulario">
+                <label for="categorias">Elige una categoría:</label>
+                <select id="categorias" name="categorias" required>
+                    <option value="">Elige una categoría</option>
+                    <option value="algoritmos">Algoritmos</option>
+                    <option value="internet">Internet</option>
+                    <option value="telecomunicaciones">Telecomunicaciones</option>
+                    <option value="programacion">Programación</option>
+                    <option value="machine-learning">Machine Learning</option>
+                </select>
+            </div>
+            
+            <div class="div-formulario">
+                <label for="contenido">Contenido</label>
+                <textarea id="contenido" rows="12" name="contenido" required></textarea>
+            </div>
+
+            <div class="div-formulario">
+                <label for="imagen">Imagen</label>
+                <input type="file" id="imagen" name="imagen" accept="image/*" required>
+            </div>
+
+            <button type="submit">Publicar</button>
+        </form>
+    </main>
+
+    <!-- Pie de página de index.html -->
+    <footer>
+        <p>© 2026 Portal de Lectura Inteligente - Prácticas de Aplicaciones en Internet</p>
+        <p>Contacto: <a href="mailto:contacto@localhost">contacto@localhost</a></p>
+    </footer>
+    
+</body>
+</html>
