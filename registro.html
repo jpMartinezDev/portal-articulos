@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal crear cuenta</title>
+    <link rel="stylesheet" href="static/articles.css">
+</head>
+<body>
+
+    <header>
+        <h1><a href="index.html">Portal de Lectura y Clasificación Inteligente de Artículos</a></h1>
+        <div id="usuario-panel">
+            <p>Estado: <em>Invitado</em> | <a href="login.html">Iniciar sesión</a> | <a href="registro.html">Crear cuenta</a></p>
+        </div>
+    </header>
+
+    <nav>
+        <h2>Categorías y Filtros</h2>
+        <ul>
+            <li><a class="topic-tab" href="">Recientes</a></li>
+            <li><a class="topic-tab" href="">Algoritmos</a></li>
+            <li><a class="topic-tab" href="">Internet</a></li>
+            <li><a class="topic-tab" href="">Telecomunicaciones</a></li>
+            <li><a class="topic-tab" href="">Programación</a></li>
+            <li><a class="topic-tab" href="">Machine Learning</a></li>
+        </ul>
+    </nav>
+
+
+    <main>
+
+        <h2>
+            Registro como autor colaborador
+        </h2>
+
+
+        <form id="registro-sesion">
+            <div id="nombre-autor" class="div-formulario">
+                <label for="autor">Nombre</label>
+                <input type="text" id="autor" name="autor" required>
+            </div>
+
+            <div id="correo-autor" class="div-formulario">
+                <label for="correo">Email</label>
+                <input type="email" id="correo" name="correo" required>
+            </div>
+
+            <div id="contrasenia-autor" class="div-formulario">
+                <label for="contrasenia">Contraseña</label>
+                <input type="password" id="contrasenia" name="contrasenia" required>
+            </div>
+
+            <div id="confirmar-contrasenia-autor" class="div-formulario">
+                <label for="confirmar">Repetir contraseña</label>
+                <input type="password" id="confirmar" name="confirmar" required>
+            </div>
+
+            <div id="condiciones-de-uso">
+                <input type="checkbox" id="confirmar-terminos" name="confirmar-terminos" required>
+                <label for="confirmar-terminos">He leído y acepto los <a href="terminos-y-condiciones.html">términos y condiciones</a></label>
+            </div>
+
+            <button type="submit">Crear cuenta</button>
+        </form>
+
+    </main>
+
+    <!-- Pie de página de index.html -->
+    <footer>
+        <p>© 2026 Portal de Lectura Inteligente - Prácticas de Aplicaciones en Internet</p>
+        <p>Contacto: <a href="mailto:contacto@localhost">contacto@localhost</a></p>
+    </footer>
+   
+</body>
+</html>
