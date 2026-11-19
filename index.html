@@ -44,21 +44,24 @@
 			<main>
 
 				<div id="barra-de-controles">
-					
-					<label for="buscar-articulo">Buscar artículo</label>
-					<input type="search" id="buscar-articulo" name="q" >
-					
-					<label for="orden-articulos">Ordenar por</label>
-					<select id="orden-articulos">
-						<option value="fecha-reciente" selected>Más recientes</option>
-						<option value="fecha-antiguo" >Más antiguos</option>
-						<option value="titulo-ascendente" >Título A-Z</option>
-						<option value="autor-ascendente" >Autor A-Z</option>
-					</select>
+					<div class="grupo-filtros">
+						<label for="buscar-articulo">Buscar artículo</label>
+						<input type="search" id="buscar-articulo" name="q" >
 
-					<button type="button" id="btn-restablecer-vista">Restablecer vista</button>
-					<button type="button" id="btn-vista-tarjeta">Vista de tarjetas</button>
-					<button type="button" id="btn-vista-compacta">Vista compacta</button>
+						<label for="orden-articulos">Ordenar por</label>
+						<select id="orden-articulos">
+							<option value="fecha-reciente" selected>Más recientes</option>
+							<option value="fecha-antiguo" >Más antiguos</option>
+							<option value="titulo-ascendente" >Título A-Z</option>
+							<option value="autor-ascendente" >Autor A-Z</option>
+						</select>
+					</div>
+
+					<div class="grupo-vistas">
+						<button type="button" id="btn-restablecer-vista">Restablecer vista</button>
+						<button type="button" id="btn-vista-tarjeta">Vista de tarjetas</button>
+						<button type="button" id="btn-vista-compacta">Vista compacta</button>
+					</div>
 
 					<p id="contador-articulos" aria-live="polite"></p>
 					<p id="sin-coincidencias" hidden>No hay artículos que coincidan con la búsqueda</p>

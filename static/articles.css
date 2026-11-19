@@ -159,12 +159,12 @@ main form{
     margin-bottom: 15px;
 }
 
-.div-formulario input:focus, .div-formulario textarea:focus, .div-formulario select:focus{
+.div-formulario input:focus, .div-formulario textarea:focus, .div-formulario select:focus, #barra-de-controles input:focus, #barra-de-controles select:focus{
     outline: 2px solid var(--navegacion);
     border-color: var(--navegacion);
 }
 
-.div-formulario input, .div-formulario textarea, .div-formulario select{
+.div-formulario input, .div-formulario textarea, .div-formulario select, #barra-de-controles input, #barra-de-controles select{
     padding: 8px;
     border: 1px solid #ccc;
     border-radius: 5px;
@@ -189,6 +189,37 @@ main form{
  #publicar-nuevo-articulo{
     max-width: 700px;
  }
+
+#barra-de-controles{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 20px;
+
+    background-color: white;
+    border-radius: 10px;
+    margin: 20px 0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    border: 1px solid #ddd;
+}
+
+
+#barra-de-controles button{
+    background-color: var(--navegacion);
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.grupo-filtros, .grupo-vistas{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
 
 
 :root{
