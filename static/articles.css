@@ -56,6 +56,10 @@ body{
     font-family: sans-serif;
     line-height: 1.6;
     margin: 0;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 .container-layout{
@@ -72,6 +76,10 @@ main{
     flex: 3;
 }
 
+main > h2{
+    text-align: center;
+}
+
 main article{
     background-color: white;
     border-radius: 10px;
@@ -80,6 +88,11 @@ main article{
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
     border: 1px solid #ddd;
     transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card-img{
+    max-width: 100%;
+    height: auto;
 }
 
 aside{
@@ -127,6 +140,55 @@ body > footer{
     color: white;
     padding: 5px;
 }
+
+/* ===== Formularios (login, registro, nuevo artículo) ===== */
+main form{
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.div-formulario{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+
+.div-formulario input:focus, .div-formulario textarea:focus, .div-formulario select:focus{
+    outline: 2px solid var(--navegacion);
+    border-color: var(--navegacion);
+}
+
+.div-formulario input, .div-formulario textarea, .div-formulario select{
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+ main form button{
+    display: block;
+    margin: 0 auto;
+
+    background-color: var(--principal);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+ }
+
+
+ #publicar-nuevo-articulo{
+    max-width: 700px;
+ }
 
 
 :root{
