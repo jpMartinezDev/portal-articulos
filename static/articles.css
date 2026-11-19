@@ -141,6 +141,16 @@ body > footer{
     padding: 5px;
 }
 
+body > header a, body > footer a{
+    color: white;
+    text-decoration: none;
+}
+
+body > header a:hover, body > header a:focus, body > footer a:hover, body > footer a:focus{
+    text-decoration: underline;
+}
+
+
 /* ===== Formularios (login, registro, nuevo artículo) ===== */
 main form{
     max-width: 400px;
@@ -205,7 +215,7 @@ main form{
 }
 
 
-#barra-de-controles button{
+#barra-de-controles button, .load-more-area button{
     background-color: var(--navegacion);
     color: white;
     border: none;
@@ -219,6 +229,11 @@ main form{
     display: flex;
     align-items: center;
     gap: 10px;
+}
+
+.load-more-area{
+    margin-top: 1.5rem;
+    text-align: center;
 }
 
 
