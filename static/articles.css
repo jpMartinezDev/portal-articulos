@@ -81,6 +81,9 @@ main > h2{
 }
 
 main article{
+    display: flex;
+    gap: 20px;
+
     background-color: white;
     border-radius: 10px;
     padding: 20px;
@@ -91,8 +94,14 @@ main article{
 }
 
 .card-img{
+    flex: none;
+    width: 200px;
     max-width: 100%;
     height: auto;
+}
+
+.card-content{
+    flex: 1;
 }
 
 aside{
