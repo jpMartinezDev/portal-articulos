@@ -356,4 +356,23 @@ main form{
     nav ul {
         flex-wrap: wrap;
     }
+    .grupo-filtros{
+        flex-wrap: wrap;
+    }
+    main article{
+        flex-direction: column;
+    }
+    .vista-compacta .card-content{
+        display: block;
+    }
+
+    .articulo-contenedor{
+       flex-direction: column;
+    }
+    .articulo-principal header{
+        flex-wrap: wrap;
+    }
+    .articulos-asside{
+       width: 100%;
+    }
 }
