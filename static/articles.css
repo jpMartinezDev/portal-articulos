@@ -93,6 +93,31 @@ main article{
     transition: transform 0.2s, box-shadow 0.2s;
 }
 
+.vista-compacta article{
+    padding: 10px 20px;
+    margin-bottom: 10px;
+}
+
+.vista-compacta header h3,
+.vista-compacta header p{
+    margin: 0;
+}
+
+.vista-compacta .card-img,
+.vista-compacta .card-summary{
+    display: none;
+}
+
+.vista-compacta .card-content{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.vista-compacta header{
+    flex: 1;
+}
+
 .card-img{
     flex: none;
     width: 200px;
