@@ -15,9 +15,48 @@ function normalizarTexto(text){
 
 
 const articulos = document.querySelectorAll('.article');
-const campoBusqueda = document.querySelector('#buscar-articulo')
+const campoBusqueda = document.querySelector('#buscar-articulo');
 const contador = document.querySelector('#contador-articulos');
-const sinResultado = document.querySelector('#sin-coincidencias')
+const sinResultado = document.querySelector('#sin-coincidencias');
+
+const filtroBusqueda = document.querySelector('#orden-articulos');
+const contenedorArticulos = document.querySelector('#lista-articulos');
+
+function ordenarArticulos(){
+    const filtroSeleccionado = filtroBusqueda.value;
+    const listaArticulos = Array.from(articulos);
+
+    if (filtroSeleccionado == 'titulo-ascendente') {
+        listaArticulos.sort(function(a, b){                 
+            return leerDatos(a).title.localeCompare(leerDatos(b).title);
+        });
+    }
+
+    if (filtroSeleccionado == 'autor-ascendente') {
+        listaArticulos.sort(function(a, b){                 
+            return leerDatos(a).author.localeCompare(leerDatos(b).author);
+        });
+    }
+
+    if (filtroSeleccionado == 'fecha-reciente') {
+        listaArticulos.sort(function(a, b){                 
+            return leerDatos(b).date.localeCompare(leerDatos(a).date);
+        });
+    }
+
+    if (filtroSeleccionado == 'fecha-antiguo') {
+        listaArticulos.sort(function(a, b){                 
+            return leerDatos(a).date.localeCompare(leerDatos(b).date);
+        });
+    }
+
+    for (const art of listaArticulos){
+        contenedorArticulos.appendChild(art);
+    }
+}
+
+filtroBusqueda.addEventListener('change', ordenarArticulos);
+
 
 function filtrarArticulos(){
     const buscado = normalizarTexto(campoBusqueda.value);
