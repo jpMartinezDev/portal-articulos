@@ -13,12 +13,15 @@ function normalizarTexto(text){
 }
 
 
+
 const articulos = document.querySelectorAll('.article');
-
 const campoBusqueda = document.querySelector('#buscar-articulo')
-campoBusqueda.addEventListener('input', function(){
+const contador = document.querySelector('#contador-articulos');
+const sinResultado = document.querySelector('#sin-coincidencias')
 
+function filtrarArticulos(){
     const buscado = normalizarTexto(campoBusqueda.value);
+    let encontrados = 0;
 
     for(const articulo of articulos){
         const datos = leerDatos(articulo);
@@ -27,10 +30,20 @@ campoBusqueda.addEventListener('input', function(){
 
         if(coincide == true){
             articulo.hidden = false;
+            encontrados++;
         } else{
             articulo.hidden = true;
 
         }
     }
 
-});
+    if(encontrados == 0){
+        sinResultado.hidden = false;
+    }else{
+        sinResultado.hidden = true;
+    }
+    contador.textContent = 'Encontrados ' + encontrados + ' de ' + articulos.length;
+}
+
+campoBusqueda.addEventListener('input', filtrarArticulos);
+filtrarArticulos();
