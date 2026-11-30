@@ -86,3 +86,19 @@ function filtrarArticulos(){
 
 campoBusqueda.addEventListener('input', filtrarArticulos);
 filtrarArticulos();
+
+
+const btnVistaTarjeta = document.querySelector('#btn-vista-tarjeta')
+const btnVistaCompacta = document.querySelector('#btn-vista-compacta')
+
+btnVistaCompacta.addEventListener('click', function(){
+    contenedorArticulos.classList.add('vista-compacta');
+    btnVistaCompacta.setAttribute('aria-pressed', 'true');
+    btnVistaTarjeta.setAttribute('aria-pressed', 'false');
+})
+
+btnVistaTarjeta.addEventListener('click', function(){
+    contenedorArticulos.classList.remove('vista-compacta')
+    btnVistaTarjeta.setAttribute('aria-pressed', 'true');
+    btnVistaCompacta.setAttribute('aria-pressed', 'false');
+})

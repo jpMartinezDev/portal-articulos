@@ -329,6 +329,10 @@ main form{
     cursor: pointer;
 }
 
+#barra-de-controles button[aria-pressed="true"]{
+    background-color: var(--principal);
+}
+
 .grupo-filtros, .grupo-vistas{
     display: flex;
     align-items: center;
