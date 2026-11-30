@@ -97,8 +97,19 @@ btnVistaCompacta.addEventListener('click', function(){
     btnVistaTarjeta.setAttribute('aria-pressed', 'false');
 })
 
-btnVistaTarjeta.addEventListener('click', function(){
+btnVistaTarjeta.addEventListener('click', mostrarTarjetas);
+
+const btnRestablecerVista = document.querySelector('#btn-restablecer-vista');
+btnRestablecerVista.addEventListener('click', function(){
+    campoBusqueda.value = '';
+    filtrarArticulos();
+    filtroBusqueda.value = 'fecha-reciente';
+    ordenarArticulos();
+    mostrarTarjetas();
+})
+
+function mostrarTarjetas(){
     contenedorArticulos.classList.remove('vista-compacta')
     btnVistaTarjeta.setAttribute('aria-pressed', 'true');
     btnVistaCompacta.setAttribute('aria-pressed', 'false');
-})
+}
